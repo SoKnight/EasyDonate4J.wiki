@@ -12,6 +12,6 @@
 > © 2021 [EasyDonate Community][easydonate]  
 > Спасибо за использование EasyDonateSDK!
 >
-> **[[Домашняя страница|Home]]** | **[[Начало работы|Getting-started]]** | **[[Подключение SDK к проекту|Import-SDK-into-your-project]]** | **[[Методы EasyDonateSDK|Available-methods]]**
+> **[[Домашняя страница|Home]]** | **[[Начало работы|Getting-started]]** | **[[Подключение SDK к проекту|Import-SDK-into-your-project]]** | **[[Работа с EasyDonateSDK|Available-methods]]**
 > 
 > [![jitpackImg]][jitpack] [![licenseImg]][license] [![issuesImg]][issues]
