@@ -64,5 +64,11 @@
 5. Убедитесь, что библиотека подключена. [Показать](https://imgur.com/weOKCVS)
 
 ## Подключение зависимости в **Intellij IDEA**
-(TODO)
+1. Загрузите JAR-файл с суффиксом `-shaded` из последнего актуального релиза [здесь](https://github.com/SoKnight/EasyDonateSDK/releases).
+2. Нажмите **File** в верхнем меню -> **Project Structure...**. [Показать](https://imgur.com/6b282Mq)
+3. Перейдите в раздел **Libraries** -> **+** -> **Java**. [Показать](https://imgur.com/fhH13mT)
+4. Выберите скачанный файл из п.1 и нажмите **ОК**. [Показать](https://imgur.com/qZgm4y4)
+5. В появившемся окне **Choose Modules** также нажмите **ОК**. [Показать](https://imgur.com/rwNDpCc)
+6. В окне структуры проекта нажмите **Apply** -> **ОК**. [Показать](https://imgur.com/s7ZBuj7)
+7. Убедитесь, что библиотека подключена. [Показать](https://imgur.com/peAYW86)
 
