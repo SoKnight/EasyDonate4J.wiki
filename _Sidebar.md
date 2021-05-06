@@ -14,7 +14,7 @@
   * [Подключение зависимости в Intellij IDEA](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-sdk-in-intellij-idea)
 
 ## Использование
-Первые шаги и общие принципы
+[Первые шаги](https://github.com/SoKnight/EasyDonateSDK/wiki/First-steps)
 
 Работа с `EasyDonateSDK`
 * Инициализация нового объекта
