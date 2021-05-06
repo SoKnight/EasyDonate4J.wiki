@@ -58,17 +58,17 @@
 
 ## Import SDK in **Eclipse IDE**
 1. Загрузите JAR-файл с суффиксом `-shaded` из последнего актуального релиза [здесь](https://github.com/SoKnight/EasyDonateSDK/releases).
-2. Нажмите **ПКМ** по проекту -> **Build Path** -> **Configure Build Path...**. [Показать](https://imgur.com/DpA1xBK)
-3. Нажмите **Add External JARs...**, выберите скачанный файл из п.1 и нажмите **Открыть**. [Показать](https://imgur.com/iDBF7ga)
-4. Нажмите **Apply and Close**. [Показать](https://imgur.com/cKzrOHB)
-5. Убедитесь, что библиотека подключена. [Показать](https://imgur.com/weOKCVS)
+2. Нажмите **ПКМ** по проекту -> **Build Path** -> **Configure Build Path...**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/eclipse-step-2.png)
+3. Нажмите **Add External JARs...**, выберите скачанный файл из п.1 и нажмите **Открыть**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/eclipse-step-3.png)
+4. Нажмите **Apply and Close**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/eclipse-step-4.png)
+5. Убедитесь, что библиотека подключена. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/eclipse-step-5.png)
 
 ## Import SDK in **Intellij IDEA**
 1. Загрузите JAR-файл с суффиксом `-shaded` из последнего актуального релиза [здесь](https://github.com/SoKnight/EasyDonateSDK/releases).
-2. Нажмите **File** в верхнем меню -> **Project Structure...**. [Показать](https://imgur.com/6b282Mq)
-3. Перейдите в раздел **Libraries** -> **+** -> **Java**. [Показать](https://imgur.com/fhH13mT)
-4. Выберите скачанный файл из п.1 и нажмите **ОК**. [Показать](https://imgur.com/qZgm4y4)
-5. В появившемся окне **Choose Modules** также нажмите **ОК**. [Показать](https://imgur.com/rwNDpCc)
-6. В окне структуры проекта нажмите **Apply** -> **ОК**. [Показать](https://imgur.com/s7ZBuj7)
-7. Убедитесь, что библиотека подключена. [Показать](https://imgur.com/peAYW86)
+2. Нажмите **File** в верхнем меню -> **Project Structure...**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-2.png)
+3. Перейдите в раздел **Libraries** -> **+** -> **Java**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-3.png)
+4. Выберите скачанный файл из п.1 и нажмите **ОК**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-4.png)
+5. В появившемся окне **Choose Modules** также нажмите **ОК**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-5.png)
+6. В окне структуры проекта нажмите **Apply** -> **ОК**. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-6.png)
+7. Убедитесь, что библиотека подключена. [Показать](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/intellij-step-7.png)
 
