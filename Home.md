@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SoKnight/PlaceholderAPI/docs/wiki/wiki/images/logo.png" alt="EasyDonate">
+  <img src="https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/logo.png" alt="EasyDonate">
 </p>  
 
 Добро пожаловать на вики по EasyDonateSDK!
