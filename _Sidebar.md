@@ -16,8 +16,8 @@
 ## Использование
 [Начало работы](https://github.com/SoKnight/EasyDonateSDK/wiki/Getting-started)
 
-Работа с `EasyDonateSDK`
-* Инициализация нового объекта
+[Работа с `EasyDonateSDK`](https://github.com/SoKnight/EasyDonateSDK/wiki/Working-with-SDK)
+* [Инициализация нового объекта](https://github.com/SoKnight/EasyDonateSDK/wiki/Working-with-SDK#create-new-sdk-instance)
 * [Доступные методы](https://github.com/SoKnight/EasyDonateSDK/wiki/Available-methods)
   * [Информация о магазине](https://github.com/SoKnight/EasyDonateSDK/wiki/Available-methods#getShopInfo)
   * [Список товаров](https://github.com/SoKnight/EasyDonateSDK/wiki/Available-methods#getProductsList)
