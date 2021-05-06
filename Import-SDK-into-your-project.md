@@ -4,11 +4,11 @@
 
 # Содержание
 * [Использование инструментов сборки](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-using-any-build-tools)
-  * [Добавление зависимости в проект с Maven]Import-SDK-into-your-project#import-sdk-with-maven]]
-  * [Добавление зависимости в проект с Gradle]Import-SDK-into-your-project#import-sdk-with-gradle]]
-* [Ручное подключение в вашей IDE]Import-SDK-into-your-project#import-into-your-ide]]
-  * [Подключение зависимости в Eclipse IDE]Import-SDK-into-your-project#import-sdk-in-eclipse-ide]]
-  * [Подключение зависимости в Intellij IDEA]Import-SDK-into-your-project#import-sdk-in-intellij-idea]]
+  * [Добавление зависимости в проект с Maven](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-sdk-with-maven)
+  * [Добавление зависимости в проект с Gradle](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-sdk-with-gradle)
+* [Ручное подключение в вашей IDE](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-into-your-ide)
+  * [Подключение зависимости в Eclipse IDE](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-sdk-in-eclipse-ide)
+  * [Подключение зависимости в Intellij IDEA](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project#import-sdk-in-intellij-idea)
 
 # Import using any build tools
 Наиболее быстрый способ начать использовать SDK - подключить его к проекту как зависимость.
