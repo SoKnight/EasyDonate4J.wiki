@@ -3,7 +3,7 @@
 ## Create new SDK instance
 Для создания и использования объекта доступа `EasyDonateSDK` вам нужно иметь ключ доступа от вашего магазина.
 
-![](https://i.imgur.com/Pcv9f02.png)
+![](https://raw.githubusercontent.com/SoKnight/EasyDonateSDK/master/wiki/images/where-is-shop-key.png)
 
 Затем, после [подключения библиотеки](https://github.com/SoKnight/EasyDonateSDK/wiki/Import-SDK-into-your-project) к вашему проекту вы можете создать новый объект доступа, заменив мой ключ на свой:
 ```java
