@@ -1,1 +1,3 @@
-Welcome to the EasyDonateSDK wiki!
+Добро пожаловать на вики по EasyDonateSDK!
+
+Используйте меню справа для навигации по разделам.
