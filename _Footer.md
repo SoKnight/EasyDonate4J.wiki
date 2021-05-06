@@ -12,6 +12,9 @@
 > © 2021 [EasyDonate Community][easydonate]  
 > Спасибо за использование EasyDonateSDK!
 >
-> **[[Домашняя страница|Home]]** | **[[Начало работы|Getting-started]]** | **[[Подключение SDK к проекту|Import-SDK-into-your-project]]** | **[[Работа с EasyDonateSDK|Available-methods]]**
+> Сообщить об ошибке или предложить идею:
+> **[ВКонтакте](https://vk.me/soknight)** | **[Telegram](https://t.me/soknight)**
+>
+> **[[Домашняя страница|Home]]** | **[[Начало работы|Getting-started]]** | **[[Подключение SDK к проекту|Import-SDK-into-your-project]]** | **[[Список методов SDK|Available-methods]]**
 > 
 > [![jitpackImg]][jitpack] [![licenseImg]][license] [![issuesImg]][issues]
