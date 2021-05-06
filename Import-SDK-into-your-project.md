@@ -3,7 +3,7 @@
 Выбирайте тот, который больше подходит в вашем случае.
 
 # Содержание
-* [[Использование инструментов сборки|Import-SDK-into-your-project#Test]]
+* [[Использование инструментов сборки|Import-SDK-into-your-project#Использование инструментов сборки]]
   * [[Добавление зависимости в проект с **Maven**|Подключение-SDK-к-вашему-проекту#Использование-инструментов-сборки]]
   * [Добавление зависимости в проект с **Maven**](https://github.com/SoKnight/EasyDonateSDK/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-SDK-%D0%BA-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83#%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D1%81-maven)
   * [Добавление зависимости в проект с **Gradle**](https://github.com/SoKnight/EasyDonateSDK/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-SDK-%D0%BA-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83#%D0%94%D0%BE%D0%B1%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82-%D1%81-gradle)
@@ -11,8 +11,7 @@
   * [Подключение зависимости в **Eclipse IDE**](https://github.com/SoKnight/EasyDonateSDK/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-SDK-%D0%BA-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83#%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-eclipse-ide)
   * [Подключение зависимости в **Intellij IDEA**](https://github.com/SoKnight/EasyDonateSDK/wiki/%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-SDK-%D0%BA-%D0%B2%D0%B0%D1%88%D0%B5%D0%BC%D1%83-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%83#%D0%9F%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B8-%D0%B2-intellij-idea)
 
-# Test
-Использование инструментов сборки
+# Использование инструментов сборки
 Наиболее быстрый способ начать использовать SDK - подключить его к проекту как зависимость.
 Сделать это вы можете через Maven или Gradle, что вам больше по душе.
 
