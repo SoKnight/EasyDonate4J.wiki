@@ -1,4 +1,4 @@
-![](https://easydonate.ru/themes/easydonate/assets/images/easydonate.png)
+![](https://raw.githubusercontent.com/SoKnight/PlaceholderAPI/docs/wiki/wiki/images/logo.png)
 
 [**Главная страница**](https://github.com/SoKnight/EasyDonateSDK/wiki)
 
