@@ -43,4 +43,4 @@
 * [Проверка подписи](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-callback-api#signature-validation)
 
 ## Готовые решения
-(Скоро)
+* [EasyPayments](https://github.com/SoKnight/EasyPayments) - Обработчик платежей
