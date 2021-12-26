@@ -13,7 +13,7 @@
 [issues]: https://github.com/SoKnight/EasyDonate4J/issues
 
 > © 2021 [EasyDonate Community][easydonate]
-> Спасибо за использование EasyDonateSDK!
+> Спасибо за использование EasyDonate4J!
 >
 > Сообщить об ошибке или предложить идею:
 > **[ВКонтакте](https://vk.me/easydonate4j)** | **[Telegram](https://t.me/soknight)**
