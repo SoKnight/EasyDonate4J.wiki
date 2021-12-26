@@ -16,9 +16,9 @@
 ## Использование
 [Начало работы](https://github.com/SoKnight/EasyDonate4J/wiki/Getting-started)
 
-[Работа с `EasyDonate4J`](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-SDK)
-* [Инициализация клиента](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-SDK#create-sdk-client)
-* [Доступные методы](https://github.com/SoKnight/EasyDonate4J/wiki/Available-methods)
+[Работа с API v3](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-api-v3)
+* [Инициализация клиента](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-api-v3#create-sdk-client)
+* [Доступные методы API v3](https://github.com/SoKnight/EasyDonate4J/wiki/Available-methods)
   * [Работа с магазином](https://github.com/SoKnight/EasyDonate4J/wiki/Available-shop-methods)
     * [Информация о магазине](https://github.com/SoKnight/EasyDonate4J/wiki/Available-shop-methods#getShopInfo)
     * [Список товаров](https://github.com/SoKnight/EasyDonate4J/wiki/Available-shop-methods#getProductsList)
@@ -37,6 +37,10 @@
     * [Виджет сообщества ВК](https://github.com/SoKnight/EasyDonate4J/wiki/Available-plugins-methods#vkontakte-community-widget)
     * [Сообщения сообщества ВК](https://github.com/SoKnight/EasyDonate4J/wiki/Available-plugins-methods#vkontakte-messages-widget)
     * [Яндекс.Метрика](https://github.com/SoKnight/EasyDonate4J/wiki/Available-plugins-methods#yandex-metrika)
+
+[Работа с Callback API](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-callback-api)
+* [Слушатели событий](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-callback-api#event-listeners)
+* [Проверка подписи](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-callback-api#signature-validation)
 
 ## Готовые решения
 (Скоро)
