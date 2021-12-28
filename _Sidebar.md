@@ -16,6 +16,8 @@
 ## Использование
 [Начало работы](https://github.com/SoKnight/EasyDonate4J/wiki/Getting-started)
 
+[Описание модулей](https://github.com/SoKnight/EasyDonate4J/wiki/Project-modules)
+
 [Работа с API v3](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-api-v3)
 * [Инициализация клиента](https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-api-v3#create-sdk-client)
 * [Доступные методы API v3](https://github.com/SoKnight/EasyDonate4J/wiki/Available-methods)
