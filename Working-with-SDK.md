@@ -1,6 +1,8 @@
 [apiV3Docs]: https://api.easydonate.ru/v/v3/start
 [callbackApiDocs]: https://api.easydonate.ru/v/v3/callback-api/about
 [projectModules]: https://github.com/SoKnight/EasyDonate4J/wiki/Project-modules
+[workingWithApiV3]: https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-api-v3
+[workingWithCallbackApi]: https://github.com/SoKnight/EasyDonate4J/wiki/Working-with-callback-api
 
 [accessKeyExampleImg]: https://raw.githubusercontent.com/SoKnight/EasyDonate4J/master/images/wiki/access-key-example.png
 
@@ -21,5 +23,11 @@
 Скопируйте его, выделив **двойным кликом ЛКМ** по нему.
 
 ### Пример ключа в открытом виде на изображении ниже:
-
 ![Пример ключа в открытом виде][accessKeyExampleImg]
+
+## Изучение документации к нужному модулю
+В зависимости от того, с каким API из списка реализованных Вы хотите работать,<br>
+Вам необходимо изучить документацию к соответствующим модулям.
+
+Например, документация по работе с **API v3** размещена на [этой][workingWithApiV3] странице, а по работе с **Callback API** — на [этой][workingWithCallbackApi].<br>
+Вы также можете изучить соответствующие разделы в боковом меню.
