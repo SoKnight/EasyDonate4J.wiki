@@ -37,7 +37,7 @@
 
 | Сервис | Artifact ID | Версия Java | Зависимости | Описание |
 |:---:|:---:|:---:|:---:|---|
-| **Apache** | `apache-http-client` | Java 8+ | HTTP Client 5 (Apache) | Сервис на базе клиента от Apache. |
+| **Apache** | `apache-http-client` | Java 8+ | HTTP Client 5<br>(Apache) | Сервис на базе клиента от Apache. |
 | **JDK Legacy** | `jdk-legacy-http-client` | Java 8+ | **—** | Очень лёгкий и совместимый сервис на<br>базе встроенного в JDK инструментария. |
 | **JDK Modern** | `jdk-modern-http-client` | Java 11+ | **—** | Сервис на базе нового встроенного<br>HTTP Client API из Java 9. |
 | **Okhttp3** | `okhttp3-http-client` | Java 8+ | Okhttp (Squareup) | Сервис на базе API от OkHttp 3. |
@@ -65,7 +65,7 @@
 | Сервис | Artifact ID | Версия Java | Зависимости | Описание |
 |:---:|:---:|:---:|:---:|---|
 | **GSON** | `gson-json-provider` | Java 8+ | GSON (Google) | Имплементации моделек на базе GSON.<br>Отлично подходит для Bukkit плагинов. |
-| **Jackson** | `jackson-json-provider` | Java 8+ | Jackson (FasterXML) | Имплементации моделек на базе Jackson.<br>Несколько быстрее и удобнее GSON, но толстоват. |
+| **Jackson** | `jackson-json-provider` | Java 8+ | Jackson<br>(FasterXML) | Имплементации моделек на базе Jackson.<br>Несколько быстрее и удобнее GSON, но толстоват. |
 
 Пример подключения зависимости в Maven:
 ```xml
