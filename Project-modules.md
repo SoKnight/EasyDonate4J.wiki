@@ -38,8 +38,8 @@
 | Сервис | Artifact ID | Версия Java | Зависимости | Описание |
 |:---:|:---:|:---:|:---:|---|
 | **Apache** | `apache-http-client` | Java 8+ | HTTP Client 5<br>(Apache) | Сервис на базе клиента от Apache. |
-| **JDK Legacy** | `jdk-legacy-http-client` | Java 8+ | **—** | Очень лёгкий и совместимый сервис на<br>базе встроенного в JDK инструментария. |
-| **JDK Modern** | `jdk-modern-http-client` | Java 11+ | **—** | Сервис на базе нового встроенного<br>HTTP Client API из Java 9. |
+| **JDK Legacy** | `jdk-legacy-http-client` | Java 8+ | **—** | Очень лёгкий и совместимый сервис на базе встроенного в JDK инструментария. |
+| **JDK Modern** | `jdk-modern-http-client` | Java 11+ | **—** | Сервис на базе нового встроенного HTTP Client API из Java 9. |
 | **Okhttp3** | `okhttp3-http-client` | Java 8+ | Okhttp (Squareup) | Сервис на базе API от OkHttp 3. |
 
 Пример подключения зависимости в Maven:
